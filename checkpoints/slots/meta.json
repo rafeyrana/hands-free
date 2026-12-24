@@ -1,0 +1,62 @@
+{
+ "base": "sentence-transformers/all-MiniLM-L6-v2",
+ "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "seed": 29,
+ "epochs": 8,
+ "best_epoch": 8,
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.39522215723991394,
+   "exact": 10,
+   "n": 14
+  },
+  {
+   "epoch": 2,
+   "loss": 0.2250324785709381,
+   "exact": 12,
+   "n": 14
+  },
+  {
+   "epoch": 3,
+   "loss": 0.11740057170391083,
+   "exact": 14,
+   "n": 14
+  },
+  {
+   "epoch": 4,
+   "loss": 0.028619632124900818,
+   "exact": 14,
+   "n": 14
+  },
+  {
+   "epoch": 5,
+   "loss": 0.007281750440597534,
+   "exact": 14,
+   "n": 14
+  },
+  {
+   "epoch": 6,
+   "loss": 0.0021509064827114344,
+   "exact": 14,
+   "n": 14
+  },
+  {
+   "epoch": 7,
+   "loss": 0.001740704057738185,
+   "exact": 14,
+   "n": 14
+  },
+  {
+   "epoch": 8,
+   "loss": 0.001376693369820714,
+   "exact": 14,
+   "n": 14
+  }
+ ],
+ "train_rows": 130,
+ "dev_rows": 14,
+ "selection": "minimum development loss",
+ "with_route": true,
+ "max_words": 40
+}

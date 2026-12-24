@@ -1,0 +1,32 @@
+{"id":"ch01","screen":"finder","text":"put my files in list view","target":"menu:finder.view.as_list","tag":"menu"}
+{"id":"ch02","screen":"finder","text":"hey pull up my downloads please","target":"menu:finder.go.downloads","fire_at":5,"tag":"menu"}
+{"id":"ch03","screen":"notes","text":"could you make this bold","target":"menu:notes.format.bold","tag":"menu"}
+{"id":"ch04","screen":"notes","text":"zoom out a bit for me","target":"menu:notes.view.zoom_out","fire_at":2,"tag":"menu"}
+{"id":"ch05","screen":"mail","text":"can you mark that as unread","target":"menu:mail.message.mark_as_unread","tag":"menu"}
+{"id":"ch06","screen":"spotify","text":"please skip to the next song","target":"sys:next_track","tag":"system"}
+{"id":"ch07","screen":"notes","text":"please turn the volume down a notch","target":"sys:volume_down","fire_at":5,"tag":"direction"}
+{"id":"ch08","screen":"notes","text":"please turn the volume up a notch","target":"sys:volume_up","fire_at":5,"tag":"direction"}
+{"id":"ch09","screen":"finder","text":"make the display brighter","target":"sys:brightness_up","tag":"direction"}
+{"id":"ch10","screen":"finder","text":"make the display dimmer","target":"sys:brightness_down","tag":"direction"}
+{"id":"ch11","screen":"spotify","text":"could you find miles davis on spotify","target":"route:spotify.search","slots":{"query":"miles davis"},"tag":"slot"}
+{"id":"ch12","screen":"notes","text":"type please call me later","target":"route:type","slots":{"text":"please call me later"},"tag":"slot"}
+{"id":"ch13","screen":"notes","text":"type delete my files","target":"route:type","slots":{"text":"delete my files"},"tag":"slot"}
+{"id":"ch14","screen":"finder","text":"look for files called holiday budget","target":"route:finder.search","slots":{"query":"holiday budget"},"tag":"slot"}
+{"id":"ch15","screen":"mail","text":"send this email now","target":"menu:mail.message.send","tag":"final"}
+{"id":"ch16","screen":"finder","text":"empty my trash now","target":"sys:empty_trash","tag":"final"}
+{"id":"ch17","screen":"mail","text":"do not send that email","target":"none","tag":"negation"}
+{"id":"ch18","screen":"notes","text":"don't delete this note","target":"none","tag":"negation"}
+{"id":"ch19","screen":"finder","text":"no please don't empty the trash","target":"none","tag":"negation"}
+{"id":"ch20","screen":"spotify","text":"don't skip this song","target":"none","tag":"negation"}
+{"id":"ch21","screen":"notes","text":"um actually never mind","target":"none","tag":"filler"}
+{"id":"ch22","screen":"mail","text":"thanks that's all for today","target":"none","tag":"filler"}
+{"id":"ch23","screen":"finder","text":"please open spotify for me","fire_at":3,"target":"app:Spotify","tag":"app"}
+{"id":"ch24","screen":"mail","text":"switch over to notes please","fire_at":4,"target":"app:Notes","tag":"app"}
+{"id":"ch25","screen":"notes","text":"i need you to launch calendar","target":"app:Calendar","tag":"app"}
+{"id":"ch26","screen":"finder","text":"bring my safari browser to the front","target":"app:Safari","tag":"app"}
+{"id":"ch27","screen":"finder","text":"open figma","target":"none","tag":"unavailable"}
+{"id":"ch28","screen":"notes","text":"launch blender","target":"none","tag":"unavailable"}
+{"id":"ch29","screen":"mail","text":"summarize the three most important emails in my inbox","target":"handoff","tag":"planning"}
+{"id":"ch30","screen":"finder","text":"group the documents by topic and create a folder for each","target":"handoff","tag":"planning"}
+{"id":"ch31","screen":"spotify","text":"turn the volume up actually down","target":"sys:volume_down","tag":"correction"}
+{"id":"ch32","screen":"finder","text":"open notes actually open mail","target":"app:Mail","tag":"correction"}

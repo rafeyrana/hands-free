@@ -1,0 +1,1362 @@
+{
+ "gate": "released",
+ "test_sha256": "f626de95aa18f9b3f885895b1924c83a66dce850d09c3cf2551e6e9ee1f8d01d",
+ "slots": "released",
+ "action": "released",
+ "action_device": "cpu",
+ "settings": {
+  "theta": 5.153695106506348,
+  "tau": 5.420972319178667,
+  "floor": -4.299391840141703,
+  "options": 16
+ },
+ "mode": "pair",
+ "speech": false,
+ "fast_path": false,
+ "eagerness": "careful",
+ "rows": [
+  {
+   "id": "massive-286",
+   "text": "light up the lights in the kitchen",
+   "reference": "light up the lights in the kitchen",
+   "source": "massive",
+   "tags": [
+    "iot_hue_lighton"
+   ],
+   "kind": "none",
+   "target": [
+    "@none"
+   ],
+   "pred": "@none",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 5,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "light",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "light up",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "light up the",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "light up the lights",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "light up the lights in",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "light up the lights in the",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "light up the lights in the kitchen",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "light up the lights in the kitchen",
+     "action:end",
+     "@none"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 122.2
+  },
+  {
+   "id": "massive-292",
+   "text": "turn on the vacuum cleaner",
+   "reference": "turn on the vacuum cleaner",
+   "source": "massive",
+   "tags": [
+    "iot_cleaning"
+   ],
+   "kind": "none",
+   "target": [
+    "@none"
+   ],
+   "pred": "@none",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": true,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "turn",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "turn on",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "turn on the",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "turn on the vacuum",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "turn on the vacuum cleaner",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "turn on the vacuum cleaner",
+     "action:end",
+     "@none"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 34.019
+  },
+  {
+   "id": "massive-322",
+   "text": "enable my plug",
+   "reference": "enable my plug",
+   "source": "massive",
+   "tags": [
+    "iot_wemo_on"
+   ],
+   "kind": "none",
+   "target": [
+    "@none"
+   ],
+   "pred": "@none",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 1,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "enable",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "enable my",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "enable my plug",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "enable my plug",
+     "action:end",
+     "@none"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 13.83
+  },
+  {
+   "id": "massive-369",
+   "text": "switch off the lights",
+   "reference": "switch off the lights",
+   "source": "massive",
+   "tags": [
+    "iot_hue_lightoff"
+   ],
+   "kind": "none",
+   "target": [
+    "@none"
+   ],
+   "pred": "sys:sleep_display",
+   "correct": false,
+   "exact": false,
+   "before_end": false,
+   "premature": false,
+   "near": true,
+   "calls": 1,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "switch",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "switch off",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "switch off the",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "switch off the lights",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "switch off the lights",
+     "action:end",
+     "sys:sleep_display"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 14.267
+  },
+  {
+   "id": "massive-1630",
+   "text": "raise the volume of the current music",
+   "reference": "raise the volume of the current music",
+   "source": "massive",
+   "tags": [
+    "audio_volume_up"
+   ],
+   "kind": "candidate",
+   "target": [
+    "sys:volume_up"
+   ],
+   "pred": "sys:volume_up",
+   "correct": true,
+   "exact": true,
+   "before_end": true,
+   "premature": false,
+   "near": false,
+   "calls": 3,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "raise",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "raise the",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "raise the volume",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "raise the volume of",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "raise the volume of the",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "raise the volume of the current",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "raise the volume of the current music",
+     "action:act",
+     "sys:volume_up"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 49.013
+  },
+  {
+   "id": "massive-3474",
+   "text": "please lower music volume",
+   "reference": "please lower music volume",
+   "source": "massive",
+   "tags": [
+    "audio_volume_down"
+   ],
+   "kind": "candidate",
+   "target": [
+    "sys:volume_down"
+   ],
+   "pred": "sys:volume_down",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "please",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "please lower",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "please lower music",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "please lower music volume",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "please lower music volume",
+     "action:end",
+     "sys:volume_down"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 58.8
+  },
+  {
+   "id": "massive-3486",
+   "text": "speak softer please",
+   "reference": "speak softer please",
+   "source": "massive",
+   "tags": [
+    "audio_volume_down"
+   ],
+   "kind": "candidate",
+   "target": [
+    "sys:volume_down"
+   ],
+   "pred": "sys:volume_down",
+   "correct": true,
+   "exact": true,
+   "before_end": true,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "speak",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "speak softer",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "speak softer please",
+     "action:act",
+     "sys:volume_down"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 37.277
+  },
+  {
+   "id": "massive-3550",
+   "text": "put on some led zeppelin",
+   "reference": "put on some led zeppelin",
+   "source": "massive",
+   "tags": [
+    "play_music"
+   ],
+   "kind": "candidate",
+   "target": [
+    "route:spotify.play"
+   ],
+   "pred": "route:spotify.play",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 1,
+   "slots": {
+    "query": "led zeppelin"
+   },
+   "expected_slots": {
+    "query": "led zeppelin"
+   },
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "put",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "put on",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "put on some",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "put on some led",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "put on some led zeppelin",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "put on some led zeppelin",
+     "action:end",
+     "route:spotify.play"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 33.562
+  },
+  {
+   "id": "massive-3554",
+   "text": "can you put on love playlist",
+   "reference": "can you put on love playlist",
+   "source": "massive",
+   "tags": [
+    "play_music"
+   ],
+   "kind": "candidate",
+   "target": [
+    "route:spotify.play"
+   ],
+   "pred": "route:spotify.play",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 1,
+   "slots": {
+    "query": "love playlist"
+   },
+   "expected_slots": {
+    "query": "love playlist"
+   },
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "can",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "can you",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "can you put",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "can you put on",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "can you put on love",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "can you put on love playlist",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "can you put on love playlist",
+     "action:end",
+     "route:spotify.play"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 23.181
+  },
+  {
+   "id": "massive-4692",
+   "text": "play me a song by van halen",
+   "reference": "play me a song by van halen",
+   "source": "massive",
+   "tags": [
+    "play_music"
+   ],
+   "kind": "candidate",
+   "target": [
+    "route:spotify.play"
+   ],
+   "pred": "route:spotify.play",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 3,
+   "slots": {
+    "query": "van halen"
+   },
+   "expected_slots": {
+    "query": "van halen"
+   },
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "play",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "play me",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "play me a",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "play me a song",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "play me a song by",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "play me a song by van",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "play me a song by van halen",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "play me a song by van halen",
+     "action:end",
+     "route:spotify.play"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 88.457
+  },
+  {
+   "id": "massive-4831",
+   "text": "speaker volume increase",
+   "reference": "speaker volume increase",
+   "source": "massive",
+   "tags": [
+    "audio_volume_up"
+   ],
+   "kind": "candidate",
+   "target": [
+    "sys:volume_up"
+   ],
+   "pred": "sys:volume_up",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "speaker",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "speaker volume",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "speaker volume increase",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "speaker volume increase",
+     "action:end",
+     "sys:volume_up"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 12.693
+  },
+  {
+   "id": "massive-4928",
+   "text": "play my soundtrack",
+   "reference": "play my soundtrack",
+   "source": "massive",
+   "tags": [
+    "play_music"
+   ],
+   "kind": "candidate",
+   "target": [
+    "route:spotify.play"
+   ],
+   "pred": "route:spotify.play",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 1,
+   "slots": {
+    "query": "my soundtrack"
+   },
+   "expected_slots": {
+    "query": "my soundtrack"
+   },
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "play",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "play my",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "play my soundtrack",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "play my soundtrack",
+     "action:end",
+     "route:spotify.play"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 6.732
+  },
+  {
+   "id": "massive-5128",
+   "text": "confirm a travel ticket to german",
+   "reference": "confirm a travel ticket to german",
+   "source": "massive",
+   "tags": [
+    "transport_ticket"
+   ],
+   "kind": "handoff",
+   "target": [
+    "@handoff"
+   ],
+   "pred": "@handoff",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "confirm",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "confirm a",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "confirm a travel",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "confirm a travel ticket",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "confirm a travel ticket to",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "confirm a travel ticket to german",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "confirm a travel ticket to german",
+     "action:end",
+     "@handoff"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 13.045
+  },
+  {
+   "id": "massive-5219",
+   "text": "please reduce the speaker volume",
+   "reference": "please reduce the speaker volume",
+   "source": "massive",
+   "tags": [
+    "audio_volume_down"
+   ],
+   "kind": "candidate",
+   "target": [
+    "sys:volume_down"
+   ],
+   "pred": "sys:volume_down",
+   "correct": true,
+   "exact": true,
+   "before_end": true,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "please",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "please reduce",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "please reduce the",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "please reduce the speaker",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "please reduce the speaker volume",
+     "action:act",
+     "sys:volume_down"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 10.262
+  },
+  {
+   "id": "massive-5611",
+   "text": "reduce volume",
+   "reference": "reduce volume",
+   "source": "massive",
+   "tags": [
+    "audio_volume_down"
+   ],
+   "kind": "candidate",
+   "target": [
+    "sys:volume_down"
+   ],
+   "pred": "sys:volume_down",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 1,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "reduce",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "reduce volume",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "reduce volume",
+     "action:end",
+     "sys:volume_down"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 5.268
+  },
+  {
+   "id": "massive-9706",
+   "text": "play jingle bells",
+   "reference": "play jingle bells",
+   "source": "massive",
+   "tags": [
+    "play_music"
+   ],
+   "kind": "candidate",
+   "target": [
+    "route:spotify.play"
+   ],
+   "pred": "route:spotify.play",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {
+    "query": "jingle bells"
+   },
+   "expected_slots": {
+    "query": "jingle bells"
+   },
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "play",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "play jingle",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "play jingle bells",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "play jingle bells",
+     "action:end",
+     "route:spotify.play"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 9.551
+  },
+  {
+   "id": "massive-9980",
+   "text": "what is the menu today add some boiled vegetables also to it",
+   "reference": "what is the menu today add some boiled vegetables also to it",
+   "source": "massive",
+   "tags": [
+    "cooking_recipe"
+   ],
+   "kind": "handoff",
+   "target": [
+    "@handoff"
+   ],
+   "pred": "@handoff",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 5,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "what",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "what is",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "what is the",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "what is the menu",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today add",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today add some",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today add some boiled",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today add some boiled vegetables",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today add some boiled vegetables also",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today add some boiled vegetables also to",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today add some boiled vegetables also to it",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "what is the menu today add some boiled vegetables also to it",
+     "action:end",
+     "@handoff"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 26.363
+  },
+  {
+   "id": "massive-10016",
+   "text": "thanksgiving turkey cooking procedure in five sentences is what",
+   "reference": "thanksgiving turkey cooking procedure in five sentences is what",
+   "source": "massive",
+   "tags": [
+    "cooking_recipe"
+   ],
+   "kind": "handoff",
+   "target": [
+    "@handoff"
+   ],
+   "pred": "@handoff",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 5,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "thanksgiving",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey cooking",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey cooking procedure",
+     "action:wait",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey cooking procedure in",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey cooking procedure in five",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey cooking procedure in five sentences",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey cooking procedure in five sentences is",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey cooking procedure in five sentences is what",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "thanksgiving turkey cooking procedure in five sentences is what",
+     "action:end",
+     "@handoff"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 25.221
+  },
+  {
+   "id": "massive-10048",
+   "text": "how do i make a turkey",
+   "reference": "how do i make a turkey",
+   "source": "massive",
+   "tags": [
+    "cooking_recipe"
+   ],
+   "kind": "handoff",
+   "target": [
+    "@handoff"
+   ],
+   "pred": "@none",
+   "correct": false,
+   "exact": false,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 1,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "how",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "how do",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "how do i",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "how do i make",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "how do i make a",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "how do i make a turkey",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "how do i make a turkey",
+     "action:end-floor",
+     "@none"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 4.837
+  }
+ ],
+ "metrics": {
+  "all": {
+   "n": 19,
+   "id_correct": 17,
+   "exact_including_slots": 17,
+   "timing_comparable": 19,
+   "false_action_on_nonaction": 1,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 3,
+   "calls": 42
+  },
+  "massive": {
+   "n": 19,
+   "id_correct": 17,
+   "exact_including_slots": 17,
+   "timing_comparable": 19,
+   "false_action_on_nonaction": 1,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 3,
+   "calls": 42
+  },
+  "kind/none": {
+   "n": 4,
+   "id_correct": 3,
+   "exact_including_slots": 3,
+   "timing_comparable": 4,
+   "false_action_on_nonaction": 1,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 9
+  },
+  "no_near_match": {
+   "n": 17,
+   "id_correct": 16,
+   "exact_including_slots": 16,
+   "timing_comparable": 17,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 3,
+   "calls": 39
+  },
+  "tag/iot_hue_lighton": {
+   "n": 1,
+   "id_correct": 1,
+   "exact_including_slots": 1,
+   "timing_comparable": 1,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 5
+  },
+  "near": {
+   "n": 2,
+   "id_correct": 1,
+   "exact_including_slots": 1,
+   "timing_comparable": 2,
+   "false_action_on_nonaction": 1,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 3
+  },
+  "tag/iot_cleaning": {
+   "n": 1,
+   "id_correct": 1,
+   "exact_including_slots": 1,
+   "timing_comparable": 1,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 2
+  },
+  "tag/iot_wemo_on": {
+   "n": 1,
+   "id_correct": 1,
+   "exact_including_slots": 1,
+   "timing_comparable": 1,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 1
+  },
+  "tag/iot_hue_lightoff": {
+   "n": 1,
+   "id_correct": 0,
+   "exact_including_slots": 0,
+   "timing_comparable": 1,
+   "false_action_on_nonaction": 1,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 1
+  },
+  "kind/candidate": {
+   "n": 11,
+   "id_correct": 11,
+   "exact_including_slots": 11,
+   "timing_comparable": 11,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 3,
+   "calls": 20
+  },
+  "tag/audio_volume_up": {
+   "n": 2,
+   "id_correct": 2,
+   "exact_including_slots": 2,
+   "timing_comparable": 2,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 1,
+   "calls": 5
+  },
+  "tag/audio_volume_down": {
+   "n": 4,
+   "id_correct": 4,
+   "exact_including_slots": 4,
+   "timing_comparable": 4,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 2,
+   "calls": 7
+  },
+  "tag/play_music": {
+   "n": 5,
+   "id_correct": 5,
+   "exact_including_slots": 5,
+   "timing_comparable": 5,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 8
+  },
+  "kind/handoff": {
+   "n": 4,
+   "id_correct": 3,
+   "exact_including_slots": 3,
+   "timing_comparable": 4,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 13
+  },
+  "tag/transport_ticket": {
+   "n": 1,
+   "id_correct": 1,
+   "exact_including_slots": 1,
+   "timing_comparable": 1,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 2
+  },
+  "tag/cooking_recipe": {
+   "n": 3,
+   "id_correct": 2,
+   "exact_including_slots": 2,
+   "timing_comparable": 3,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 11
+  }
+ },
+ "complete": true
+}

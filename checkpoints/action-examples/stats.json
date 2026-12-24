@@ -1,0 +1,36 @@
+{
+ "theta": 2.933316707611084,
+ "recall_target": 0.98,
+ "sample_other": 0.15,
+ "gate_dev": {
+  "theta": 2.933316707611084,
+  "act_moments": 142,
+  "recall": 0.9859154929577465,
+  "passed": 216,
+  "pass_rate": 0.2946793997271487,
+  "passed_per_command": 1.4896551724137932
+ },
+ "train": {
+  "commands": 1304,
+  "moments": 6926,
+  "selected": 3121,
+  "wait, gate closed (available)": 4502,
+  "wait, gate closed": 697,
+  "fixed": 525,
+  "wait, gate open (available)": 666,
+  "wait, gate open": 666,
+  "act": 779,
+  "act-or-wait": 454
+ },
+ "dev": {
+  "commands": 145,
+  "moments": 733,
+  "selected": 264,
+  "wait, gate closed (available)": 469,
+  "fixed": 59,
+  "wait, gate open (available)": 63,
+  "wait, gate open": 63,
+  "act": 86,
+  "act-or-wait": 56
+ }
+}

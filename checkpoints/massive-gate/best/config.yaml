@@ -1,0 +1,59 @@
+family: bienc
+seed: 13
+device: cpu
+encoder:
+  name: sentence-transformers/all-MiniLM-L6-v2
+  revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  pooling: mean
+  max_option_tokens: 24
+  max_query_tokens: 40
+  freeze: false
+  gradient_checkpointing: false
+  option_chunk: 0
+  tiny:
+    hidden: 32
+    layers: 2
+    heads: 2
+    intermediate: 64
+data:
+  train:
+  - corpus/train
+  test:
+  - corpus/test
+  dev_frac: 0.1
+  dev_context_frac: 0.0
+  dev_contexts: []
+  split_seed: 13
+  max_train_commands: 0
+  allow_test_context_overlap: true
+  near_dup_threshold: 0.8
+train:
+  max_steps: 180
+  lr_encoder: 3.0e-05
+  lr_head: 0.001
+  weight_decay: 0.01
+  warmup_steps: 12
+  grad_clip: 1.0
+  contexts_per_batch: 1
+  moments_per_context: 16
+  eval_every: 60
+  eval_at_start: true
+  log_every: 10
+  amp: bf16
+  select_metric: dev_loss
+  final_weight: 3.0
+  num_threads: 0
+augment:
+  enabled: true
+  candidate_keep_min: 0.6
+  shuffle: true
+  state_drop_window_p: 0.3
+distill:
+  enabled: false
+  teacher_scores: []
+  weight: 0.5
+  temperature: 1.0
+  acting_only: true
+  fixed_answers: false
+model:
+  init_temperature: 0.05

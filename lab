@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+ROOT="$PWD"
+umask 077
+source "$ROOT/runtime.sh"
+export OMP_NUM_THREADS=${OMP_NUM_THREADS:-2} MKL_NUM_THREADS=${MKL_NUM_THREADS:-2}
+export HF_HUB_DISABLE_TELEMETRY=1 TOKENIZERS_PARALLELISM=false
+cmd=${1:-help}
+if [[ "$#" -gt 0 ]]; then shift; fi
+mac_only() {
+    if [[ "$(uname -s)" != Darwin || "$(uname -m)" != arm64 ]]; then
+        echo "Live capture and control require a native Apple Silicon Mac." >&2; exit 2
+    fi
+}
+case "$cmd" in
+  help|-h|--help)
+    echo "bash lab setup | restore | test | smoke | build | train | demo | eval | pair | slots | prepare | review | compare | cases | speech | latency | infer | verify"
+    echo "bash lab adapt | train-full                  # requires explicit DEVICE=mps or DEVICE=cuda"
+    echo "Mac only: capture, dry, voice, pilot, show, live. The live command can operate the Mac."
+    echo "See README.md for arguments, inputs, model downloads and safety settings."
+    exit 0;;
+  setup)
+    command -v uv >/dev/null || { echo "Install uv first. On Mac with Homebrew run brew install uv."; exit 2; }
+    [[ -e .venv/bin/python ]] || uv venv --python 3.12 .venv
+    source .venv/bin/activate
+    python integration/bootstrap.py
+    if [[ "$(uname -s)" == Darwin ]]; then
+        mac_only
+        uv pip install -e "$HANDS_FREE_DEPS/kinglet-training[test]" -r "$HANDS_FREE_DEPS/opendive/requirements.txt" 'transformers==5.27.1'
+    elif [[ "${TORCH_BACKEND:-cpu}" == cpu && "$(uname -m)" == x86_64 ]]; then
+        uv pip install --torch-backend=cpu -c integration/cpu-constraints.txt -e "$HANDS_FREE_DEPS/kinglet-training[test]" soundfile sounddevice
+    else
+        uv pip install --torch-backend="${TORCH_BACKEND:-cpu}" -e "$HANDS_FREE_DEPS/kinglet-training[test]" soundfile sounddevice 'transformers==5.27.1'
+    fi
+    python dataset.py
+    python -c 'import torch; print(torch.__version__, "MPS:",torch.backends.mps.is_available(), "CUDA:",torch.cuda.is_available())'
+    exit 0;;
+esac
+if [[ -x .venv/bin/python ]]; then
+    source .venv/bin/activate
+elif [[ -z "${VIRTUAL_ENV:-}" ]]; then
+    echo "Run bash lab setup first." >&2; exit 2
+fi
+case "$cmd" in
+  restore) python integration/restore.py "$@" ;;
+  test)
+    python check_bridge.py
+    python -m pytest -q tests "$@"
+    (cd "$HANDS_FREE_DEPS/kinglet-training" && python -m pytest -q)
+    # Load platform-specific stdlib code before the simulated Mac changes sys.platform.
+    (cd "$HANDS_FREE_DEPS/opendive" && python -c 'import urllib.request,pytest,sys; sys.exit(pytest.main(sys.argv[1:]))' -q -rs tests/test_live_{hands,session,voice,typing}.py tests/test_fastpath.py)
+    ;;
+  build) python dataset.py ;;
+  smoke) RUNS="${RUNS:-runs/smoke}" SMOKE=1 bash train_pair.sh ;;
+  train) bash train_gate.sh ;;
+  adapt) : "${DEVICE:?Set DEVICE=mps or DEVICE=cuda}"; RECIPE=checkpoint SMOKE=0 bash train_pair.sh ;;
+  goals) bash train_goals.sh "$@" ;;
+  train-full) : "${DEVICE:?Set DEVICE=mps or DEVICE=cuda}"; SMOKE=0 bash train_pair.sh ;;
+  eval) python -u bench.py --out results/local-gate.json "$@" ;;
+  pair) python -u bench.py --pair --out results/local-pair.json "$@" ;;
+  infer|verify) HF_HUB_OFFLINE=1 python -u "$cmd.py" "$@" ;;
+  prepare|demo|review|compare|cases|speech|slots|latency) python -u "$cmd.py" "$@" ;;
+  capture) mac_only; python -m fastcu.mac.capture --out private/captures --delay 4 --no-tabs "$@" ;;
+  dry|voice|pilot|show|live)
+    mac_only
+    [[ $# -eq 0 ]] || { echo 'No extra flags for live commands. See README.md.' >&2; exit 2; }
+    RUN_DIR="${RUNS:-runs/pair}"
+    if [[ "$RUN_DIR" != /* ]]; then RUN_DIR="$ROOT/$RUN_DIR"; fi
+    cd "$HANDS_FREE_DEPS/opendive"
+    unset FASTCU_HOME
+    flags=(--set actions.model=kinglet --set speech.model=earlybird --policy whenbig --eagerness careful --hold-text --no-live-text --no-goal --local-only --no-memory --no-see --no-trace --earlybird "$HANDS_FREE_DEPS/earlybird/release/earlybird")
+    case "$cmd" in
+       dry) flags+=(--line) ;;
+       voice) flags+=(--voice) ;;
+       pilot) flags+=(--line --small "$RUN_DIR/gate" --big "$RUN_DIR/action/best" --pilot-thresholds "$RUN_DIR/thresholds.json" --no-fast-path) ;;
+       show) flags+=(--ui --show-me) ;;
+       live)
+            echo "Real actions enabled for ${APPS:-Notes}. Press Esc twice to stop."
+            flags+=(--ui --execute --apps "${APPS:-Notes}") ;;
+    esac
+    python -m fastcu.live "${flags[@]}" ;;
+  *) echo "Unknown command $cmd. Run bash lab help." >&2; exit 2;;
+esac

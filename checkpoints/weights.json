@@ -1,0 +1,5 @@
+{
+  "checkpoints/massive-gate/best/model.pt": "7fcfbaf9616b82169a8bd709ce4b487b22b8f64956ffe345b838c22c93c1a96d",
+  "checkpoints/slots/encoder/model.safetensors": "1d252296de6c31a92a5d0ff0e7bf44070f4af02918c0c26e46c74f8ef0429382",
+  "checkpoints/slots/head.pt": "01faf11cada103545aa32f0639ecb0c1f32612b4083060f5ba718f5a9ba8d451"
+}

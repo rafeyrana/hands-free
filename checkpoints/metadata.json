@@ -1,0 +1,8 @@
+{
+  "checkpoints/massive-gate/best/config.yaml": "c80d55b6836d86cda08a641aa0b044464e920f1c23f50a443d6e486b726dc29f",
+  "checkpoints/massive-gate/best/meta.json": "202b5e286d6d444d5d03336aadd07c27b988fe420ce6cea158dcf590eacbbf87",
+  "checkpoints/slots/encoder/config.json": "29033d2ec940dfe60716a4bc779f2d52dba0fd237e4b13ac71c32ae96a0121f4",
+  "checkpoints/slots/encoder/tokenizer.json": "2fc687b11de0bc1b3d8348f92e3b49ef1089a621506c7661fbf3248fcd54947e",
+  "checkpoints/slots/encoder/tokenizer_config.json": "1128dd50ff3f913671a9405619c1bd8f9e9ddc28f62257cb94ed70683590b715",
+  "checkpoints/slots/meta.json": "2c914dd92340777004ff93c0540f02609fb844a543b047b048c6b2de5cb56bc9"
+}

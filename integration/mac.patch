@@ -1,0 +1,27 @@
+diff --git a/fastcu/live/__main__.py b/fastcu/live/__main__.py
+index 3d19baf..a74bdc4 100644
+--- a/fastcu/live/__main__.py
++++ b/fastcu/live/__main__.py
+@@ -89,0 +90,2 @@
++    ap.add_argument("--pilot-thresholds", metavar="PATH",
++                    help="Dry run only. Read kinglet-training runs/thresholds.json for --small and --big.")
+@@ -352,0 +355,5 @@
++    if a.pilot_thresholds and (a.ui or a.execute or not whenbig or not a.small or not a.big
++                               or a.big == "none" or a.live_text or not a.no_goal or not a.local_only):
++        print("--pilot-thresholds needs --small, --big, --no-goal and --local-only in a non-UI "
++              "dry run with the whenbig policy and live text off", file=sys.stderr)
++        return 2
+@@ -388,0 +396,3 @@
++            if a.pilot_thresholds:
++                from .pilot import use_pilot_thresholds
++                settings = use_pilot_thresholds(settings, a.pilot_thresholds)
+diff --git a/tests/test_live_voice.py b/tests/test_live_voice.py
+index debd317..4083c66 100644
+--- a/tests/test_live_voice.py
++++ b/tests/test_live_voice.py
+@@ -385 +385 @@
+-    su, ha, as_ = (tok.ids[k] for k in ("_su", "ha", "as"))
++    su, ha, as_ = (tok.ids[k] for k in ("_tu", "ha", "as"))
+@@ -396 +396 @@
+-    assert two.adds([])[tok.ids["_su"]] == 2.0
++    assert two.adds([])[tok.ids["_tu"]] == 2.0

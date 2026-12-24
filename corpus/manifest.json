@@ -1,0 +1,29 @@
+{
+  "train": {
+    "commands": 1449,
+    "sources": {
+      "massive": 697,
+      "example": 67,
+      "template": 685
+    },
+    "labels": {
+      "none": 449,
+      "candidate": 865,
+      "handoff": 135
+    },
+    "sha256": "226b8ad30409c31e1880dbb5f4aa6966bf003bada7c9a567c27dea00308428cd"
+  },
+  "test": {
+    "commands": 205,
+    "sources": {
+      "challenge": 32,
+      "massive": 173
+    },
+    "labels": {
+      "candidate": 55,
+      "none": 112,
+      "handoff": 38
+    },
+    "sha256": "082387675dc0bb7d8539d0c64d69a88e242d61fc7218726107d958eb0d19fe1c"
+  }
+}

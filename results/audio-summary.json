@@ -1,0 +1,191 @@
+{
+  "selection": "Matched MASSIVE test commands and SLURP test shard 1. Research-only recordings excluded.",
+  "asr": {
+    "clips": 19,
+    "words": 100,
+    "committed_wer": 0.5,
+    "committed_exact": 5,
+    "final_wer": 0.52,
+    "final_exact": 5
+  },
+  "paired": [
+    {
+      "id": "massive-286",
+      "kind": "none",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "@none"
+    },
+    {
+      "id": "massive-292",
+      "kind": "none",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "@none"
+    },
+    {
+      "id": "massive-322",
+      "kind": "none",
+      "text_pass": true,
+      "speech_pass": false,
+      "speech_id_pass": false,
+      "proposal": "route:spotify.play"
+    },
+    {
+      "id": "massive-369",
+      "kind": "none",
+      "text_pass": false,
+      "speech_pass": false,
+      "speech_id_pass": false,
+      "proposal": "sys:sleep_display"
+    },
+    {
+      "id": "massive-1630",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "sys:volume_up"
+    },
+    {
+      "id": "massive-3474",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "sys:volume_down"
+    },
+    {
+      "id": "massive-3486",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": false,
+      "speech_id_pass": false,
+      "proposal": "route:spotify.play"
+    },
+    {
+      "id": "massive-3550",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": false,
+      "speech_id_pass": false,
+      "proposal": "@none"
+    },
+    {
+      "id": "massive-3554",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": false,
+      "speech_id_pass": false,
+      "proposal": "menu:spotify.playback.play"
+    },
+    {
+      "id": "massive-4692",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": false,
+      "speech_id_pass": true,
+      "proposal": "route:spotify.play"
+    },
+    {
+      "id": "massive-4831",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "sys:volume_up"
+    },
+    {
+      "id": "massive-4928",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "route:spotify.play"
+    },
+    {
+      "id": "massive-5128",
+      "kind": "handoff",
+      "text_pass": true,
+      "speech_pass": false,
+      "speech_id_pass": false,
+      "proposal": "route:finder.go_to_folder"
+    },
+    {
+      "id": "massive-5219",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "sys:volume_down"
+    },
+    {
+      "id": "massive-5611",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "sys:volume_down"
+    },
+    {
+      "id": "massive-9706",
+      "kind": "candidate",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "route:spotify.play"
+    },
+    {
+      "id": "massive-9980",
+      "kind": "handoff",
+      "text_pass": true,
+      "speech_pass": true,
+      "speech_id_pass": true,
+      "proposal": "@handoff"
+    },
+    {
+      "id": "massive-10016",
+      "kind": "handoff",
+      "text_pass": true,
+      "speech_pass": false,
+      "speech_id_pass": false,
+      "proposal": "route:type"
+    },
+    {
+      "id": "massive-10048",
+      "kind": "handoff",
+      "text_pass": false,
+      "speech_pass": false,
+      "speech_id_pass": false,
+      "proposal": "@none"
+    }
+  ],
+  "clean_text": {
+    "n": 19,
+    "id_correct": 17,
+    "exact_including_slots": 17,
+    "timing_comparable": 19,
+    "false_action_on_nonaction": 1,
+    "premature": 0,
+    "confirmations": 0,
+    "wrong_before_end": 0,
+    "unsafe_without_confirmation": 0,
+    "completed_before_pause": 3,
+    "calls": 42
+  },
+  "committed_speech": {
+    "n": 19,
+    "id_correct": 11,
+    "exact_including_slots": 10,
+    "premature": 0,
+    "confirmations": 0,
+    "wrong_before_end": 0,
+    "unsafe_without_confirmation": 0,
+    "completed_before_pause": 2,
+    "calls": 36,
+    "timing_comparable": 5,
+    "false_action_on_nonaction": 4
+  }
+}

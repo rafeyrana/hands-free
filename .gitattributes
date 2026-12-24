@@ -1,0 +1,4 @@
+# Preserve the original notices including their whitespace.
+corpus/massive/CITATION.md whitespace=-blank-at-eol
+legal/LICENSE.lfm whitespace=-blank-at-eol
+legal/slurp_license.txt whitespace=-blank-at-eol

@@ -1,0 +1,293 @@
+{
+  "n": 22,
+  "correct": 17,
+  "rows": [
+    {
+      "id": "ch11",
+      "step": 0,
+      "text": "could you find miles davis on spotify",
+      "target": "route:spotify.search",
+      "expected": {
+        "query": "miles davis"
+      },
+      "pred": {
+        "query": "miles davis"
+      },
+      "exact": true
+    },
+    {
+      "id": "ch12",
+      "step": 0,
+      "text": "type please call me later",
+      "target": "route:type",
+      "expected": {
+        "text": "please call me later"
+      },
+      "pred": {
+        "text": "later"
+      },
+      "exact": false
+    },
+    {
+      "id": "ch13",
+      "step": 0,
+      "text": "type delete my files",
+      "target": "route:type",
+      "expected": {
+        "text": "delete my files"
+      },
+      "pred": {
+        "text": "delete my files"
+      },
+      "exact": true
+    },
+    {
+      "id": "ch14",
+      "step": 0,
+      "text": "look for files called holiday budget",
+      "target": "route:finder.search",
+      "expected": {
+        "query": "holiday budget"
+      },
+      "pred": {
+        "query": "holiday budget"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-781",
+      "step": 0,
+      "text": "play bilando",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "bilando"
+      },
+      "pred": {
+        "query": "bilando"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-783",
+      "step": 0,
+      "text": "play love songs",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "love songs"
+      },
+      "pred": {
+        "query": "love songs"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-1467",
+      "step": 0,
+      "text": "play slayer",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "slayer"
+      },
+      "pred": {
+        "query": "slayer"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-2007",
+      "step": 0,
+      "text": "please play thirteen",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "thirteen"
+      },
+      "pred": {
+        "query": "thirteen"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-2527",
+      "step": 0,
+      "text": "play classic rock",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "classic rock"
+      },
+      "pred": {
+        "query": "classic rock"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-2717",
+      "step": 0,
+      "text": "i want to hear purple haze",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "purple haze"
+      },
+      "pred": {
+        "query": "purple haze"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-2781",
+      "step": 0,
+      "text": "please play some jazz music",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "jazz music"
+      },
+      "pred": {
+        "query": "jazz music"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-2962",
+      "step": 0,
+      "text": "please play a song by bruno mars",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "bruno mars"
+      },
+      "pred": {
+        "query": "bruno mars"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-3550",
+      "step": 0,
+      "text": "put on some led zeppelin",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "led zeppelin"
+      },
+      "pred": {
+        "query": "led zeppelin"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-3554",
+      "step": 0,
+      "text": "can you put on love playlist",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "love playlist"
+      },
+      "pred": {
+        "query": "love playlist"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-4031",
+      "step": 0,
+      "text": "play pandora nineties dance party",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "pandora nineties dance party"
+      },
+      "pred": {
+        "query": "dance party"
+      },
+      "exact": false
+    },
+    {
+      "id": "massive-4152",
+      "step": 0,
+      "text": "please play the song every time i see you",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "every time i see you"
+      },
+      "pred": {
+        "query": "you"
+      },
+      "exact": false
+    },
+    {
+      "id": "massive-4692",
+      "step": 0,
+      "text": "play me a song by van halen",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "van halen"
+      },
+      "pred": {
+        "query": "van halen"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-4909",
+      "step": 0,
+      "text": "play songs by barenaked ladies",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "barenaked ladies"
+      },
+      "pred": {
+        "query": "barenaked ladies"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-4928",
+      "step": 0,
+      "text": "play my soundtrack",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "my soundtrack"
+      },
+      "pred": {
+        "query": "soundtrack"
+      },
+      "exact": false
+    },
+    {
+      "id": "massive-9457",
+      "step": 0,
+      "text": "play the song let it go",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "let it go"
+      },
+      "pred": {
+        "query": "let it"
+      },
+      "exact": false
+    },
+    {
+      "id": "massive-9460",
+      "step": 0,
+      "text": "play nineties hip hop",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "nineties hip hop"
+      },
+      "pred": {
+        "query": "nineties hip hop"
+      },
+      "exact": true
+    },
+    {
+      "id": "massive-9706",
+      "step": 0,
+      "text": "play jingle bells",
+      "target": "route:spotify.play",
+      "expected": {
+        "query": "jingle bells"
+      },
+      "pred": {
+        "query": "jingle bells"
+      },
+      "exact": true
+    }
+  ],
+  "model": "checkpoints/slots"
+}

@@ -1,0 +1,17 @@
+# Tested with CPython 3.12, Linux x86_64 and the PyTorch CPU index.
+accelerate==1.16.0
+huggingface-hub==2.8.0
+numpy==2.5.5
+peft==0.22.0
+pillow==13.0.0
+pytest==9.2.0
+pyyaml==6.0.5
+rapidfuzz==4.0.1
+safetensors==0.8.0
+sentence-transformers==6.3.0
+sounddevice==0.5.6
+soundfile==0.14.0
+tokenizers==0.23.3
+torch==2.16.0
+torchvision==0.29.2
+transformers==5.27.1

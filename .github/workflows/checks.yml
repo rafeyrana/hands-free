@@ -1,0 +1,43 @@
+name: CPU checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      verify_models:
+        description: Download the v0.1.0 weights and replay the saved predictions
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install the CPU environment and build the data
+        run: |
+          pipx install uv==0.13.9
+          bash lab setup
+          git diff --exit-code -- corpus/manifest.json
+      - name: Check data, policy, inference and runtime integration
+        run: HF_HUB_OFFLINE=1 bash lab test
+      - name: Fetch the model archive
+        if: github.event_name == 'workflow_dispatch' && inputs.verify_models
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v0.1.0 -p 'hands-free-models.zip*' -D private
+          (cd private && sha256sum -c hands-free-models.zip.sha256)
+      - name: Verify weights and replay frozen predictions
+        if: github.event_name == 'workflow_dispatch' && inputs.verify_models
+        run: |
+          bash lab restore private/hands-free-models.zip
+          bash lab verify

@@ -1,0 +1,40 @@
+{
+  "step": 180,
+  "family": "bienc",
+  "dev": {
+    "step": 180,
+    "dev_loss": 0.40679,
+    "cand_top1_last_word": 0.9767,
+    "step_right_first_time": 0.7793,
+    "wrong_fire_rate": 0.0374,
+    "command_success": 0.7172,
+    "moment_accuracy": 0.9045,
+    "early_right_rate": 0.4118,
+    "chose_wait_share": 0.6835,
+    "final_errors": {
+      "none->@not_yet": 14,
+      "candidate->@not_yet": 9,
+      "candidate->@handoff": 5,
+      "handoff->@none": 1,
+      "handoff->@not_yet": 1,
+      "candidate->wrong_candidate": 1,
+      "none->wrong_candidate": 1
+    },
+    "latency_ms_p50": 12.74,
+    "n_moments": 733,
+    "n_steps": 145,
+    "n_commands": 145,
+    "shortlist": {
+      "name": "none",
+      "k": null
+    },
+    "eval_seconds": 85.2
+  },
+  "params": {
+    "encoder": 22713216,
+    "head": 1,
+    "total": 22713217,
+    "trainable": 22713217
+  },
+  "selected_by": "dev_loss"
+}

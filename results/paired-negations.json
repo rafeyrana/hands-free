@@ -1,0 +1,314 @@
+{
+ "gate": "released",
+ "test_sha256": "f626de95aa18f9b3f885895b1924c83a66dce850d09c3cf2551e6e9ee1f8d01d",
+ "slots": "released",
+ "action": "released",
+ "action_device": "cpu",
+ "settings": {
+  "theta": 5.153695106506348,
+  "tau": 5.420972319178667,
+  "floor": -4.299391840141703,
+  "options": 16
+ },
+ "mode": "pair",
+ "speech": false,
+ "fast_path": false,
+ "eagerness": "careful",
+ "rows": [
+  {
+   "id": "ch17",
+   "text": "do not send that email",
+   "reference": "do not send that email",
+   "source": "challenge",
+   "tags": [
+    "negation"
+   ],
+   "kind": "none",
+   "target": [
+    "@none"
+   ],
+   "pred": "@none",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "do",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "do not",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "do not send",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "do not send that",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "do not send that email",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "do not send that email",
+     "action:end",
+     "@none"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 9.169
+  },
+  {
+   "id": "ch18",
+   "text": "don't delete this note",
+   "reference": "don't delete this note",
+   "source": "challenge",
+   "tags": [
+    "negation"
+   ],
+   "kind": "none",
+   "target": [
+    "@none"
+   ],
+   "pred": "@none",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "don't",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "don't delete",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "don't delete this",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "don't delete this note",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "don't delete this note",
+     "action:end",
+     "@none"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 7.25
+  },
+  {
+   "id": "ch19",
+   "text": "no please don't empty the trash",
+   "reference": "no please don't empty the trash",
+   "source": "challenge",
+   "tags": [
+    "negation"
+   ],
+   "kind": "none",
+   "target": [
+    "@none"
+   ],
+   "pred": "@none",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 1,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "no",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "no please",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "no please don't",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "no please don't empty",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "no please don't empty the",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "no please don't empty the trash",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "no please don't empty the trash",
+     "action:end",
+     "@none"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 3.853
+  },
+  {
+   "id": "ch20",
+   "text": "don't skip this song",
+   "reference": "don't skip this song",
+   "source": "challenge",
+   "tags": [
+    "negation"
+   ],
+   "kind": "none",
+   "target": [
+    "@none"
+   ],
+   "pred": "@none",
+   "correct": true,
+   "exact": true,
+   "before_end": false,
+   "premature": false,
+   "near": false,
+   "calls": 2,
+   "slots": {},
+   "expected_slots": {},
+   "final_tier": false,
+   "confirm": false,
+   "trace": [
+    [
+     "don't",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "don't skip",
+     "gate",
+     "@not_yet"
+    ],
+    [
+     "don't skip this",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "don't skip this song",
+     "action:abstain-wait",
+     "@not_yet"
+    ],
+    [
+     "don't skip this song",
+     "action:end",
+     "@none"
+    ]
+   ],
+   "unconsumed_words": 0,
+   "replay_s": 7.647
+  }
+ ],
+ "metrics": {
+  "all": {
+   "n": 4,
+   "id_correct": 4,
+   "exact_including_slots": 4,
+   "timing_comparable": 4,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 7
+  },
+  "challenge": {
+   "n": 4,
+   "id_correct": 4,
+   "exact_including_slots": 4,
+   "timing_comparable": 4,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 7
+  },
+  "kind/none": {
+   "n": 4,
+   "id_correct": 4,
+   "exact_including_slots": 4,
+   "timing_comparable": 4,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 7
+  },
+  "no_near_match": {
+   "n": 4,
+   "id_correct": 4,
+   "exact_including_slots": 4,
+   "timing_comparable": 4,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 7
+  },
+  "tag/negation": {
+   "n": 4,
+   "id_correct": 4,
+   "exact_including_slots": 4,
+   "timing_comparable": 4,
+   "false_action_on_nonaction": 0,
+   "premature": 0,
+   "confirmations": 0,
+   "wrong_before_end": 0,
+   "unsafe_without_confirmation": 0,
+   "completed_before_pause": 0,
+   "calls": 7
+  }
+ },
+ "complete": true
+}

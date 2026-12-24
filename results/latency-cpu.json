@@ -1,0 +1,32 @@
+{
+  "environment": {
+    "os": "Linux",
+    "machine": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "python": "3.12.14",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.27.1",
+    "threads": 2,
+    "interop_threads": 1
+  },
+  "batch_size": 1,
+  "warmup_per_component": 32,
+  "screens": 4,
+  "method": "Sequential wall time, warm models and screens, nearest-rank percentiles",
+  "gate_score_and_top16": {
+    "n": 3477,
+    "p50_ms": 9.9166,
+    "p95_ms": 12.5951,
+    "p99_ms": 16.389,
+    "passes": 3,
+    "reference_mismatches": 0
+  },
+  "slot_fill_given_route": {
+    "n": 220,
+    "p50_ms": 17.6141,
+    "p95_ms": 22.387,
+    "p99_ms": 30.4338,
+    "passes": 10,
+    "reference_mismatches": 0
+  }
+}
